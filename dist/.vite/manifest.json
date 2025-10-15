@@ -1,0 +1,33 @@
+{
+  "_motion-D6awLnLd.js": {
+    "file": "assets/motion-D6awLnLd.js",
+    "name": "motion",
+    "imports": [
+      "_react-Bzgz95E1.js"
+    ]
+  },
+  "_react-Bzgz95E1.js": {
+    "file": "assets/react-Bzgz95E1.js",
+    "name": "react"
+  },
+  "_ui-DxEI4W_T.js": {
+    "file": "assets/ui-DxEI4W_T.js",
+    "name": "ui",
+    "imports": [
+      "_motion-D6awLnLd.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-DTE3vwkJ.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_motion-D6awLnLd.js",
+      "_react-Bzgz95E1.js"
+    ],
+    "css": [
+      "assets/index-EoOH3uhy.css"
+    ]
+  }
+}
